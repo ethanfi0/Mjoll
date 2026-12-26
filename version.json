@@ -1,15 +1,12 @@
 {
-  "code": 6,
-  "nom": "2.0",
+  "code": 7,
+  "nom": "2.0.1",
   "lanceur": 1,
-  "url": "https://github.com/ethanfi0/Mjoll/raw/dcee11b899e8207a3b651aa3a992b127b2f65263/Mjoll.zip",
-  "sha256": "ad6698b52f20f5357230e95b7d365b0131d038839876951b438d09672d51c543",
-  "taille": 1515341,
+  "url": "https://github.com/ethanfi0/Mjoll/raw/88ea76397430d631422c4040d0d0b827002e13e6/Mjoll.zip",
+  "sha256": "d671a17b664574ae369dc62b75ce3133f9eae3490a5fb9307f5235eb78321242",
+  "taille": 1515373,
   "notes": [
-    "Toute l'interface est refaite, dans l'univers de Bifrost : la soie en fond, les onglets en haut",
-    "Tes parties et tes jeux s'affichent avec leurs vraies jaquettes",
-    "L'accueil montre ta Thor avec ses deux écrans en direct",
-    "Trois teintes au choix dans Réglages : Vive, Nacre et Nuit"
+    "Les sauvegardes que tu exportes ne s'affichent plus parmi tes jeux"
   ],
-  "signature": "23d58334874504f434b7cc7aba81a8af70b0896566178240c16db9f9b5a87a352d39999d560141020ec2aa45075d203effa8baced6f7596d1694412dc993fb953900e69521b42c028a35264ccf95014c345a88a3fb0946590befe39f4c6847d1f065dd1b7abc355b2faf193b06cb01b201f680757cc4fa462141bb8e173305bddc5e682423fcc22d7d61ab9490f0ba218cad6d3e3376d438fe51320db571b1b58e0955604eca5a0b8552812ef3c3e0b8eee502897452dffad00f7d71cc7a05d0b3a41b0569fba5591e7a53a5d9bc45259852bf9db8972b98f1044b2cee2a3052e465b26a7d8fc936a6162b3a05e44dbdb085e353427443a52d73e6f13d68fc65c3179ae60177ba24b09105ce7631df643bf84d56908802c50ae8300e3c934dccb6b9087d6110a9fbfd32eb368bc9548425d45a63e4abaf5c90ccfe98d9e65fa977faed7a1293223c9f9b57c2d62d49af44cbfce14be5aeeb1b1578e04036c24bc8335ff4487fa4e9a46d8798c163a4e302e2f816964f5da6287fd3a45696d5f5"
+  "signature": "4a1b0b5ba02c28c7cffcf1c767a8c97fc0b15bf6c7e8933f5b4a72b8d05607b771c3aac3ca478af40ea63546b6b0a721d7552d4e8189e3cc596b08fa1166a637b21b6116ce601f68ef7c100084931f0f3d490470d27c80ade19b714e8f2b9658b571fc2f04cca2a6ad1a67bae538c2dddcbca850af8baba3c571be02da1f2650a688310c6bc215ae7dbcb63009c3dceb292dce2abad0b3c4fc9c381524bc0a38fefa0b83777aa09cff421be37501f049bcdcdab09ae0d30b60d953a9077dfc9608dec4a20cac7d69579c6646e08dc9eac7a1b906d8f8fed2720635e4e5b3195e077663add1e95c9e6ed023b018df159d14d2cf21f1eb5c479cdedfaa91114d3de0525cd7eb01abc1b7adcf4f7ef2a466e96142be2deda92c7ff1405b11618b95bc66220b3b3980c2091b548069fe01f53d432fdf13cc18f544a9837db82a895205cdb3a0461617dd3f1c112f09dd2ea15df04f9b4d1f5ff689a2963c75dcc887ad6ad2c2ad5fecddd6220b7a33b1b1183ab3c16cdedd12996e2a10a2a70ca33b"
 }

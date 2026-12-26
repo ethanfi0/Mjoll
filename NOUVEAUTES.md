@@ -1,5 +1,9 @@
 # Nouveautés
 
+## 2.0.1
+
+- Les sauvegardes que tu exportes ne s'affichent plus parmi tes jeux
+
 ## 2.0
 
 - Toute l'interface est refaite, dans l'univers de Bifrost : la soie en fond, les onglets en haut
