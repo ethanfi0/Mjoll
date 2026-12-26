@@ -1,0 +1,14 @@
+{
+  "code": 3,
+  "nom": "1.3",
+  "lanceur": 1,
+  "url": "https://github.com/ethanfi0/Mjoll/raw/66f4e4ecbaf5372abecff244fe0966b02cf06fe4/Mjoll.zip",
+  "sha256": "bf5f924da5a33059b2fbe0bfd8d7a8b55041907bcdc2a3d717d545177aef8e15",
+  "taille": 694189,
+  "notes": [
+    "Foudre devient Mjoll, avec une nouvelle icône",
+    "Les mises à jour arrivent toutes seules depuis GitHub",
+    "Sauvegardes jeu par jeu : copie, remplace ou ajoute une sauvegarde téléchargée"
+  ],
+  "signature": "d6eb6277876e5db4c04ef1831a43e12160644f6d72c6fd780436190c0fd3bd81a12613ea0efc837b33562946202504f4a3b4499d3c61472c5ed27aaa18a40ff274a3f688e4d0c9225ca0a969b86f030ec06c9f318afca87a4b249c63fe3a90ebcfc70555cd55a0a68581e8cbe2fc45008cebe4c04b10c48b813eeb6ab54d5744d1ab2ad718ccb821f15def9add1bc78c848c1cd377d47df797d97eae5fe12312c810a63afe0d80e0723339ea1735a5dcfb0458803d9c7f772b6f58a022fddc76675970a60eab8a2e4b543fa55a93035f23c87b895b65678fbbb93d4a6ede463536c1e33a145c7351b92e1b932d2ebe75d9d3ed99b76a9244436a3f73cd1e89159d41441c5c31a0748252c30552a51e8f43dfb1f76631b53c2b1744b571454ef6100153a2fe253a9b2092510eec070cf29cfabcf849c25833524e195a530f64f848aba9bc879e33649bc5a296af75966ef8869d9d551cd9113e684cf0241e9179cfe502327732655b96fea9d034f9ee95c95bf9c9221d9086722a38ae7bf2577e"
+}
