@@ -4,7 +4,7 @@
 
 Le compagnon PC de l'AYN Thor : branche la console en USB ou en Wi-Fi, et tout se règle depuis Windows.
 
-![La page des sauvegardes de jeux](apercu.png)
+![L'accueil de Mjoll, avec la Thor et ses deux écrans en direct](apercu.png)
 
 ## Ce qu'il fait
 
@@ -28,3 +28,7 @@ Mjoll regarde [`version.json`](version.json) au démarrage, télécharge la nouv
 Les changements de chaque version sont dans [`NOUVEAUTES.md`](NOUVEAUTES.md).
 
 Mjoll ne contient aucun jeu ni aucun émulateur. Il fonctionne aussi avec d'autres consoles et téléphones Android.
+
+## Crédits
+
+Pictogrammes des consoles : [retroarch-assets](https://github.com/libretro/retroarch-assets), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les jaquettes ne sont pas dans Mjoll : elles sont cherchées en ligne, sur libretro-thumbnails et l'eShop.
