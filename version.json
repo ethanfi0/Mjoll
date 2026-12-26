@@ -1,14 +1,13 @@
 {
-  "code": 4,
-  "nom": "1.4",
+  "code": 5,
+  "nom": "1.5",
   "lanceur": 1,
-  "url": "https://github.com/ethanfi0/Mjoll/raw/1fc032ed8381c9b5e46b350172ffb0708750ba02/Mjoll.zip",
-  "sha256": "68b50409d4870aeec1dd6edd87028ffb2616ea794de9771b439193afc9758fad",
-  "taille": 695842,
+  "url": "https://github.com/ethanfi0/Mjoll/raw/18c9e30acd88e74fa9eb5db0c758b7ebcb67e8ab/Mjoll.zip",
+  "sha256": "3c57946ba7748381f5868ae38348fdb2280d10b8e78f2f5faa19164f0d9c45a0",
+  "taille": 696532,
   "notes": [
-    "Corrigé : « Permission denied » en remplaçant une sauvegarde. Mjoll a maintenant trois façons d'écrire chez l'émulateur",
-    "Si la Thor refuse quand même, Mjoll prépare un fichier prêt à importer dans Eden",
-    "Les sauvegardes de Mario Kart 8 Deluxe sont reconnues toutes seules"
+    "Quand un jeu a plusieurs parties, Mjoll montre laquelle est utilisée par l'émulateur et la choisit d'office",
+    "Mjoll prévient si la sauvegarde ajoutée est déjà celle en place"
   ],
-  "signature": "6bf60a6f8d52cfba00fcf3c511f159e60adaade772876b9bf4c9ceb1e0f86804fed08a69601dff918cc3efd41fc584946385fea40308136ad6d8cb2b9356bc7b89e20762e0257aa54f26c1b202a1ede85c57541c245ac2f11f3320314632ad124e948d52720872f0d05d7a69b368bcc3aebbe9c2ac39bb00f5b6325a5764c321982df583c208f0621d2ddf89228ef9ef5c531058af2728a7f634556f58edaf954d2058c1cd9a59929d083d234e4fb27450fd2314239f8c185c2b1622a23aa2116d062962363a8352c96eaa3cb74a7f4cc616614ee7cd6556350f9680caea66e9bfc878045adbbc61961123cf61d95cf6fe75327b27af4ef791661a9297d78d9479aad3f224f7dbe791757d865f8bb2ce333926d913877f3fcbafbc5d883e683e797cd76592c74097e6ce05bff1611e6498eeae71f60b38319363ead32fa9353aa5552caeb6cd65966708793997ffd860b4c529cf440369f8f6214746bdaffafcd9d597e7ca3e5addb1fb03b5b429cd56641324b31b8343e2ff8a19ecb5d28e87"
+  "signature": "7212282d42c61505d406981109dc8de3470c0e2562c168e4e8cc0958d3487a05e76caffd0991daae82ccb2b07888dc28267cf0b68ceb3a383c962c37e43eb527472e1454850ef9751e2cd7d102b0635191c801923f6f559e377950d8fbb6ca09053cddfcee94fde48143ca91679fdb7870f2495176e8e19368e2f2ae04707cc2b3a4720698a330a077dd7382e0d81e93f0ccd7ae2cf607625f137bac67e7996b86df03c9d16a66fe3dea3b2a6c7c92b4bdd19664ccbe30af0089029f7918823e009f8abac701ee85df05df9145dba4dfad5bc1751684d31370c0f41f6d2104c32e9d30f0457497cfae5fab84a9c8c14360e056b079ba1fa1388db381ed88f503319e78734b0028ecb11b03cb7bbea990da54e252abf632893956a9801bfd865039988b3c5e5fc253bcec1da0055bd5935955f9800110faf0116ca09327dfec440aa9d923cfb8535c9b2a2aa80544ea108a4e211241af8c96f2d8bb8feafddf3764898813333095549e42b96fe21ccf27b8fd2bc057805f4d194659551f01215f"
 }

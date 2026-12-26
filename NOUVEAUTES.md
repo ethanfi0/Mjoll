@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 1.5
+
+- Quand un jeu a plusieurs parties, Mjoll montre laquelle est utilisée par l'émulateur et la choisit d'office
+- Mjoll prévient si la sauvegarde ajoutée est déjà celle en place
+
 ## 1.4
 
 - Corrigé : « Permission denied » en remplaçant une sauvegarde. Mjoll a maintenant trois façons d'écrire chez l'émulateur
