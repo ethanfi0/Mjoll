@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 2.0
+
+- Toute l'interface est refaite, dans l'univers de Bifrost : la soie en fond, les onglets en haut
+- Tes parties et tes jeux s'affichent avec leurs vraies jaquettes
+- L'accueil montre ta Thor avec ses deux écrans en direct
+- Trois teintes au choix dans Réglages : Vive, Nacre et Nuit
+
 ## 1.5
 
 - Quand un jeu a plusieurs parties, Mjoll montre laquelle est utilisée par l'émulateur et la choisit d'office

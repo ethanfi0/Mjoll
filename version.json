@@ -1,13 +1,15 @@
 {
-  "code": 5,
-  "nom": "1.5",
+  "code": 6,
+  "nom": "2.0",
   "lanceur": 1,
-  "url": "https://github.com/ethanfi0/Mjoll/raw/18c9e30acd88e74fa9eb5db0c758b7ebcb67e8ab/Mjoll.zip",
-  "sha256": "3c57946ba7748381f5868ae38348fdb2280d10b8e78f2f5faa19164f0d9c45a0",
-  "taille": 696532,
+  "url": "https://github.com/ethanfi0/Mjoll/raw/dcee11b899e8207a3b651aa3a992b127b2f65263/Mjoll.zip",
+  "sha256": "ad6698b52f20f5357230e95b7d365b0131d038839876951b438d09672d51c543",
+  "taille": 1515341,
   "notes": [
-    "Quand un jeu a plusieurs parties, Mjoll montre laquelle est utilisée par l'émulateur et la choisit d'office",
-    "Mjoll prévient si la sauvegarde ajoutée est déjà celle en place"
+    "Toute l'interface est refaite, dans l'univers de Bifrost : la soie en fond, les onglets en haut",
+    "Tes parties et tes jeux s'affichent avec leurs vraies jaquettes",
+    "L'accueil montre ta Thor avec ses deux écrans en direct",
+    "Trois teintes au choix dans Réglages : Vive, Nacre et Nuit"
   ],
-  "signature": "7212282d42c61505d406981109dc8de3470c0e2562c168e4e8cc0958d3487a05e76caffd0991daae82ccb2b07888dc28267cf0b68ceb3a383c962c37e43eb527472e1454850ef9751e2cd7d102b0635191c801923f6f559e377950d8fbb6ca09053cddfcee94fde48143ca91679fdb7870f2495176e8e19368e2f2ae04707cc2b3a4720698a330a077dd7382e0d81e93f0ccd7ae2cf607625f137bac67e7996b86df03c9d16a66fe3dea3b2a6c7c92b4bdd19664ccbe30af0089029f7918823e009f8abac701ee85df05df9145dba4dfad5bc1751684d31370c0f41f6d2104c32e9d30f0457497cfae5fab84a9c8c14360e056b079ba1fa1388db381ed88f503319e78734b0028ecb11b03cb7bbea990da54e252abf632893956a9801bfd865039988b3c5e5fc253bcec1da0055bd5935955f9800110faf0116ca09327dfec440aa9d923cfb8535c9b2a2aa80544ea108a4e211241af8c96f2d8bb8feafddf3764898813333095549e42b96fe21ccf27b8fd2bc057805f4d194659551f01215f"
+  "signature": "23d58334874504f434b7cc7aba81a8af70b0896566178240c16db9f9b5a87a352d39999d560141020ec2aa45075d203effa8baced6f7596d1694412dc993fb953900e69521b42c028a35264ccf95014c345a88a3fb0946590befe39f4c6847d1f065dd1b7abc355b2faf193b06cb01b201f680757cc4fa462141bb8e173305bddc5e682423fcc22d7d61ab9490f0ba218cad6d3e3376d438fe51320db571b1b58e0955604eca5a0b8552812ef3c3e0b8eee502897452dffad00f7d71cc7a05d0b3a41b0569fba5591e7a53a5d9bc45259852bf9db8972b98f1044b2cee2a3052e465b26a7d8fc936a6162b3a05e44dbdb085e353427443a52d73e6f13d68fc65c3179ae60177ba24b09105ce7631df643bf84d56908802c50ae8300e3c934dccb6b9087d6110a9fbfd32eb368bc9548425d45a63e4abaf5c90ccfe98d9e65fa977faed7a1293223c9f9b57c2d62d49af44cbfce14be5aeeb1b1578e04036c24bc8335ff4487fa4e9a46d8798c163a4e302e2f816964f5da6287fd3a45696d5f5"
 }
