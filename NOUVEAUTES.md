@@ -1,5 +1,10 @@
 # Nouveautés
 
+## 2.1.1
+
+- Mjoll se trouve dans le menu Démarrer : touche Windows, puis tape mjoll
+- Un raccourci Mjoll est aussi posé directement dans le dossier de Mjoll
+
 ## 2.1
 
 - Une notification Windows te prévient quand un transfert de fichiers ou un déplacement de jeux est fini, ou s'il a échoué

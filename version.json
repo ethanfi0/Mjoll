@@ -1,14 +1,13 @@
 {
-  "code": 8,
-  "nom": "2.1",
+  "code": 9,
+  "nom": "2.1.1",
   "lanceur": 1,
-  "url": "https://github.com/ethanfi0/Mjoll/raw/1133ff43879677bf2f4c22b24641b53da51149b6/Mjoll.zip",
-  "sha256": "e8a64acd5a49664146d3822cc24a7ee3e85f5d6795e7ab1ff0c062ff220661a4",
-  "taille": 1518596,
+  "url": "https://github.com/ethanfi0/Mjoll/raw/7d9d08c1c67282005b10bc684ffe6c65587e9650/Mjoll.zip",
+  "sha256": "d89a1760bddc314dea251752e267d945b342e11c6ed8cd8cd444e699a5bb701e",
+  "taille": 1519807,
   "notes": [
-    "Une notification Windows te prévient quand un transfert de fichiers ou un déplacement de jeux est fini, ou s'il a échoué",
-    "Clique dessus pour rouvrir Mjoll",
-    "Pour la couper ou l'essayer : Réglages, Notifications"
+    "Mjoll se trouve dans le menu Démarrer : touche Windows, puis tape mjoll",
+    "Un raccourci Mjoll est aussi posé directement dans le dossier de Mjoll"
   ],
-  "signature": "98dc0e07a99e46a0b83194551286ef2dbc7adf98b54c30c7e7d87387a4bc74cc3ba77d3196a6b967ffae99a47fee6b58ead20e550136604fbe8e2576d353d41a7c726210a4f153000b5c2e275f1807276ff272dec599fea68e79b691d9454f41c7e95c6b5e2799fe430480fd2a304e4c39b47ad2ae1666a75bb27613c73303d61c04d046cb6f5eff59e4726d1d08c97ebd78634cb1113f5cdb34a23acb58df0d09a9841a316d467b76fe8b2d16d2a9da0b137c9d2aced1cb9ae62d072a5e1373f850dda6b3e67769e87109633049707dfbaa2afb70f1f73dec9940bfa1077abe83d435be52ecc8f668c3f52a980a62aea7f5d6f3d44092cec9f437d56cf409a37e578f38375269617ee5c9a90c189782523eab80002eb5ed949232cd25b8c2455e7ecffca0c0a38afa7cd441d1f4ccd535ce6840423df1d64590be4943b5482845365ef42b9e49f00a62ffdd940c705dd3e37074362910c3ae1989d4ec6beeaf9e2cefa375ead9df44cfef44f7342f3a210cfc2eda5fde7197014dfca628fa6e"
+  "signature": "9b6f0b94d954076a1a84f0f64f2810791d85632cb61c845d8b357d8d525ea5189816b9c1bed4b8267ef2aaec2755b8a2279fd9d2868f8f26df745233bae40389fe4a3e632c68f0c09b9ca787711ab940e1e3f62baeb452c66f0a2bb5f381c5d6277436e7b20bb27a17e9e83c31bcc0558d98128d2163c6346f4c60fb441acf8dbee64578dba9fdf691a2092a74680c1fe884db1054795cfdc8f627a6552846f2107679a3c4a488e467ebb92513a75e54db26144b5fe87402b8cc0eca998207fa3990aa272a8465be0cf772d89a7b86cbebb06ef9ca0702fdc6984298afb4691694b6c357e4613394bd6252256cee1f25b1eee4468ebc17f01ad5ccdc9374102deaa60e5c7c05fe90d136772533929fe5fff3a5ad4f183b7010373b2d6f02c3f583c4b1b9315fd8eb718474b4956d50ae5a692c261135af5b03e946e97c5c62b8cc62d57c22d31e660d226abac59c0fa8978eb70503c758ecfc938d8e0ef031fff9cc20678fcdf7e2ea5ee202fbfbc15acc2bd99215443822f08fd498f4cd4126"
 }
