@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 2.1
+
+- Une notification Windows te prévient quand un transfert de fichiers ou un déplacement de jeux est fini, ou s'il a échoué
+- Clique dessus pour rouvrir Mjoll
+- Pour la couper ou l'essayer : Réglages, Notifications
+
 ## 2.0.1
 
 - Les sauvegardes que tu exportes ne s'affichent plus parmi tes jeux
